@@ -1,0 +1,376 @@
+---
+import Layout from "../components/Layout.astro";
+import Button from "../components/Button.astro";
+import Typography from "../components/Typography.astro";
+import Link from "../components/Link.js";
+---
+
+<Layout title="Services | My Agency">
+  <!-- Header Section -->
+  <section class="max-w-6xl mx-auto px-4 py-16 text-center">
+    <Typography as="h1" variant="h1" class="mb-6">Our Services</Typography>
+    <Typography
+      as="p"
+      variant="body"
+      color="secondary"
+      class="max-w-3xl mx-auto"
+    >
+      We offer comprehensive web solutions to help your business thrive in the
+      digital world. From concept to launch and beyond, we're your trusted
+      technology partner.
+    </Typography>
+  </section>
+
+  <!-- Web Development -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <Typography
+          as="span"
+          variant="overline"
+          color="accent"
+          class="mb-2 block"
+        >
+          Core Service
+        </Typography>
+        <Typography as="h2" variant="h2" class="mb-4"
+          >Web Development</Typography
+        >
+        <Typography as="p" color="secondary" class="mb-6">
+          We build fast, secure, and scalable websites using modern
+          technologies. Whether you need a simple landing page or a complex web
+          application, we deliver solutions that exceed expectations.
+        </Typography>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <div>
+              <Typography as="p" weight="medium" class="mb-1"
+                >Custom Web Applications</Typography
+              >
+              <Typography as="p" variant="body-sm" color="secondary">
+                Tailored solutions built with React, Vue, or Astro
+              </Typography>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <div>
+              <Typography as="p" weight="medium" class="mb-1"
+                >Content Management Systems</Typography
+              >
+              <Typography as="p" variant="body-sm" color="secondary">
+                Easy-to-use platforms for managing your content
+              </Typography>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <div>
+              <Typography as="p" weight="medium" class="mb-1"
+                >API Development & Integration</Typography
+              >
+              <Typography as="p" variant="body-sm" color="secondary">
+                Connect your systems and automate workflows
+              </Typography>
+            </div>
+          </div>
+        </div>
+
+        <Button variant="primary">Get Started</Button>
+      </div>
+
+      <div
+        class="bg-background-secondary rounded-lg p-8 border border-border-primary"
+      >
+        <Typography as="h3" variant="h4" class="mb-4"
+          >Technologies We Use</Typography
+        >
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >React</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >Next.js</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >Astro</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >TypeScript</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >Node.js</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >Python</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >PostgreSQL</span
+          >
+          <span class="px-3 py-1 bg-background-tertiary rounded-full text-sm"
+            >MongoDB</span
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UI/UX Design -->
+  <section class="bg-background-secondary py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div
+          class="order-2 md:order-1 bg-background-primary rounded-lg p-8 border border-border-primary"
+        >
+          <Typography as="h3" variant="h4" class="mb-4"
+            >Our Design Process</Typography
+          >
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="text-accent-primary font-bold">01</span>
+              <div>
+                <Typography as="p" weight="medium"
+                  >Research & Discovery</Typography
+                >
+                <Typography as="p" variant="body-sm" color="secondary"
+                  >Understanding your users and business goals</Typography
+                >
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-accent-primary font-bold">02</span>
+              <div>
+                <Typography as="p" weight="medium">Wireframing</Typography>
+                <Typography as="p" variant="body-sm" color="secondary"
+                  >Creating the structure and flow</Typography
+                >
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-accent-primary font-bold">03</span>
+              <div>
+                <Typography as="p" weight="medium">Visual Design</Typography>
+                <Typography as="p" variant="body-sm" color="secondary"
+                  >Crafting beautiful, on-brand interfaces</Typography
+                >
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-accent-primary font-bold">04</span>
+              <div>
+                <Typography as="p" weight="medium"
+                  >Prototyping & Testing</Typography
+                >
+                <Typography as="p" variant="body-sm" color="secondary"
+                  >Validating designs with real users</Typography
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="order-1 md:order-2">
+          <Typography
+            as="span"
+            variant="overline"
+            color="accent"
+            class="mb-2 block"
+          >
+            Design Excellence
+          </Typography>
+          <Typography as="h2" variant="h2" class="mb-4">UI/UX Design</Typography
+          >
+          <Typography as="p" color="secondary" class="mb-6">
+            Great design is more than just aesthetics. We create intuitive,
+            user-centered experiences that are beautiful, functional, and drive
+            real business results.
+          </Typography>
+
+          <div class="space-y-3 mb-6">
+            <div class="flex items-start gap-3">
+              <span class="text-accent-primary text-xl">✓</span>
+              <Typography as="p">User Research & Testing</Typography>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-accent-primary text-xl">✓</span>
+              <Typography as="p">Responsive Design for All Devices</Typography>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-accent-primary text-xl">✓</span>
+              <Typography as="p">Accessibility Standards Compliance</Typography>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-accent-primary text-xl">✓</span>
+              <Typography as="p">Design Systems & Style Guides</Typography>
+            </div>
+          </div>
+
+          <Button variant="primary">View Our Portfolio</Button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-Commerce -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <Typography
+          as="span"
+          variant="overline"
+          color="accent"
+          class="mb-2 block"
+        >
+          Grow Your Business
+        </Typography>
+        <Typography as="h2" variant="h2" class="mb-4"
+          >E-Commerce Solutions</Typography
+        >
+        <Typography as="p" color="secondary" class="mb-6">
+          Launch a powerful online store that converts visitors into customers.
+          We build custom e-commerce platforms optimized for sales, with
+          seamless checkout experiences and easy inventory management.
+        </Typography>
+
+        <div class="space-y-3 mb-6">
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <Typography as="p">Custom Shopify Development</Typography>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <Typography as="p">WooCommerce & WordPress</Typography>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <Typography as="p">Payment Gateway Integration</Typography>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <Typography as="p">Inventory & Order Management</Typography>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="text-accent-primary text-xl">✓</span>
+            <Typography as="p">Analytics & Conversion Optimization</Typography>
+          </div>
+        </div>
+
+        <Button variant="primary">Start Selling Online</Button>
+      </div>
+
+      <div
+        class="bg-background-secondary rounded-lg p-8 border border-border-primary"
+      >
+        <Typography as="h3" variant="h4" class="mb-4"
+          >E-Commerce Features</Typography
+        >
+        <div class="grid grid-cols-2 gap-4">
+          <div class="p-4 bg-background-tertiary rounded-lg">
+            <Typography as="p" weight="semibold" class="mb-1"
+              >Fast Checkout</Typography
+            >
+            <Typography as="p" variant="body-sm" color="secondary"
+              >One-click purchase options</Typography
+            >
+          </div>
+          <div class="p-4 bg-background-tertiary rounded-lg">
+            <Typography as="p" weight="semibold" class="mb-1"
+              >Mobile First</Typography
+            >
+            <Typography as="p" variant="body-sm" color="secondary"
+              >Optimized for phones</Typography
+            >
+          </div>
+          <div class="p-4 bg-background-tertiary rounded-lg">
+            <Typography as="p" weight="semibold" class="mb-1"
+              >SEO Ready</Typography
+            >
+            <Typography as="p" variant="body-sm" color="secondary"
+              >Built for search engines</Typography
+            >
+          </div>
+          <div class="p-4 bg-background-tertiary rounded-lg">
+            <Typography as="p" weight="semibold" class="mb-1">Secure</Typography
+            >
+            <Typography as="p" variant="body-sm" color="secondary"
+              >SSL & PCI compliant</Typography
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Services -->
+  <section class="bg-background-secondary py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-12">
+        <Typography as="h2" variant="h2" class="mb-4"
+          >Additional Services</Typography
+        >
+        <Typography as="p" color="secondary" class="max-w-2xl mx-auto">
+          Supporting services to ensure your digital success
+        </Typography>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div
+          class="p-6 bg-background-primary rounded-lg border border-border-primary"
+        >
+          <Typography as="h3" variant="h5" class="mb-3"
+            >SEO Optimization</Typography
+          >
+          <Typography as="p" variant="body-sm" color="secondary" class="mb-4">
+            Get found by your customers with search engine optimization
+            strategies that drive organic traffic.
+          </Typography>
+          <Link href="/contact" variant="subtle">Learn more →</Link>
+        </div>
+
+        <div
+          class="p-6 bg-background-primary rounded-lg border border-border-primary"
+        >
+          <Typography as="h3" variant="h5" class="mb-3"
+            >Maintenance & Support</Typography
+          >
+          <Typography as="p" variant="body-sm" color="secondary" class="mb-4">
+            Keep your website running smoothly with regular updates, security
+            patches, and technical support.
+          </Typography>
+          <Link href="/contact" variant="subtle">Learn more →</Link>
+        </div>
+
+        <div
+          class="p-6 bg-background-primary rounded-lg border border-border-primary"
+        >
+          <Typography as="h3" variant="h5" class="mb-3"
+            >Performance Optimization</Typography
+          >
+          <Typography as="p" variant="body-sm" color="secondary" class="mb-4">
+            Speed up your website for better user experience and higher search
+            rankings.
+          </Typography>
+          <Link href="/contact" variant="subtle">Learn more →</Link>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="max-w-6xl mx-auto px-4 py-16 text-center">
+    <Typography as="h2" variant="h2" class="mb-4"
+      >Ready to Get Started?</Typography
+    >
+    <Typography as="p" color="secondary" class="mb-8 max-w-2xl mx-auto">
+      Let's discuss which services are right for your project
+    </Typography>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <Button variant="primary" size="lg">Schedule a Consultation</Button>
+      <Button variant="outline" size="lg">View Our Work</Button>
+    </div>
+  </section>
+</Layout>

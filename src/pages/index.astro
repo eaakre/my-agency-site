@@ -1,0 +1,192 @@
+---
+import Layout from "../components/Layout.astro";
+import Button from "../components/Button.astro";
+import Typography from "../components/Typography.astro";
+import Link from "../components/Link.js";
+---
+
+<Layout title="Home | Web Development Agency">
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-4 py-20 text-center">
+    <Typography as="h1" variant="h1" class="mb-6">
+      Build Digital Experiences That Drive Results
+    </Typography>
+    <Typography
+      as="p"
+      variant="body"
+      color="secondary"
+      class="mb-8 max-w-2xl mx-auto"
+    >
+      We craft beautiful, high-performance websites and applications that help
+      your business grow. From design to deployment, we've got you covered.
+    </Typography>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <Button variant="primary" size="lg">Get Started</Button>
+      <Button variant="outline" size="lg">View Our Work</Button>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center mb-12">
+      <Typography as="h2" variant="h2" class="mb-4">Our Services</Typography>
+      <Typography as="p" color="secondary" class="max-w-2xl mx-auto">
+        End-to-end solutions tailored to your business needs
+      </Typography>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Service 1 -->
+      <div
+        class="p-6 rounded-lg bg-background-secondary border border-border-primary"
+      >
+        <Typography as="h3" variant="h4" class="mb-3"
+          >Web Development</Typography
+        >
+        <Typography as="p" variant="body-sm" color="secondary" class="mb-4">
+          Custom websites and web applications built with modern technologies
+          like React, Vue, and Astro.
+        </Typography>
+        <Link href="/services/web-development" variant="subtle"
+          >Learn more →</Link
+        >
+      </div>
+
+      <!-- Service 2 -->
+      <div
+        class="p-6 rounded-lg bg-background-secondary border border-border-primary"
+      >
+        <Typography as="h3" variant="h4" class="mb-3">UI/UX Design</Typography>
+        <Typography as="p" variant="body-sm" color="secondary" class="mb-4">
+          Beautiful, intuitive interfaces that delight users and drive
+          conversions.
+        </Typography>
+        <Link href="/services/design" variant="subtle">Learn more →</Link>
+      </div>
+
+      <!-- Service 3 -->
+      <div
+        class="p-6 rounded-lg bg-background-secondary border border-border-primary"
+      >
+        <Typography as="h3" variant="h4" class="mb-3">E-Commerce</Typography>
+        <Typography as="p" variant="body-sm" color="secondary" class="mb-4">
+          Powerful online stores that are optimized for sales and easy to
+          manage.
+        </Typography>
+        <Link href="/services/ecommerce" variant="subtle">Learn more →</Link>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="bg-background-secondary py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-12">
+        <Typography as="h2" variant="h2" class="mb-4">Our Process</Typography>
+        <Typography as="p" color="secondary" class="max-w-2xl mx-auto">
+          A proven approach to deliver exceptional results
+        </Typography>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-8">
+        <!-- Step 1 -->
+        <div class="text-center">
+          <div
+            class="w-16 h-16 rounded-full bg-accent-primary text-white flex items-center justify-center text-2xl font-bold mx-auto mb-4"
+          >
+            1
+          </div>
+          <Typography as="h3" variant="h5" class="mb-2">Discovery</Typography>
+          <Typography as="p" variant="body-sm" color="secondary">
+            We learn about your business, goals, and target audience
+          </Typography>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="text-center">
+          <div
+            class="w-16 h-16 rounded-full bg-accent-primary text-white flex items-center justify-center text-2xl font-bold mx-auto mb-4"
+          >
+            2
+          </div>
+          <Typography as="h3" variant="h5" class="mb-2">Design</Typography>
+          <Typography as="p" variant="body-sm" color="secondary">
+            Create wireframes and high-fidelity designs for your approval
+          </Typography>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="text-center">
+          <div
+            class="w-16 h-16 rounded-full bg-accent-primary text-white flex items-center justify-center text-2xl font-bold mx-auto mb-4"
+          >
+            3
+          </div>
+          <Typography as="h3" variant="h5" class="mb-2">Development</Typography>
+          <Typography as="p" variant="body-sm" color="secondary">
+            Build your project with clean, maintainable code
+          </Typography>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="text-center">
+          <div
+            class="w-16 h-16 rounded-full bg-accent-primary text-white flex items-center justify-center text-2xl font-bold mx-auto mb-4"
+          >
+            4
+          </div>
+          <Typography as="h3" variant="h5" class="mb-2">Launch</Typography>
+          <Typography as="p" variant="body-sm" color="secondary">
+            Deploy to production and provide ongoing support
+          </Typography>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-3 gap-8 text-center">
+      <div>
+        <Typography as="div" variant="h1" color="accent" class="mb-2"
+          >50+</Typography
+        >
+        <Typography as="p" color="secondary">Projects Completed</Typography>
+      </div>
+      <div>
+        <Typography as="div" variant="h1" color="accent" class="mb-2"
+          >98%</Typography
+        >
+        <Typography as="p" color="secondary">Client Satisfaction</Typography>
+      </div>
+      <div>
+        <Typography as="div" variant="h1" color="accent" class="mb-2"
+          >5+</Typography
+        >
+        <Typography as="p" color="secondary">Years Experience</Typography>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-accent-primary text-white py-16">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <Typography as="h2" variant="h2" class="mb-4 text-white">
+        Ready to Start Your Project?
+      </Typography>
+      <Typography as="p" variant="body" class="mb-8 text-white opacity-90">
+        Let's discuss how we can help bring your vision to life
+      </Typography>
+      <div class="flex gap-4 justify-center flex-wrap">
+        <Button variant="secondary" size="lg">Schedule a Call</Button>
+        <Button
+          variant="outline"
+          size="lg"
+          class="border-white text-white hover:bg-white hover:text-accent-primary"
+        >
+          View Pricing
+        </Button>
+      </div>
+    </div>
+  </section>
+</Layout>

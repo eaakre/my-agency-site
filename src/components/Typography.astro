@@ -1,0 +1,66 @@
+---
+interface Props {
+  as?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6" | "p" | "span" | "label";
+  variant?:
+    | "h1"
+    | "h2"
+    | "h3"
+    | "h4"
+    | "h5"
+    | "h6"
+    | "body"
+    | "body-sm"
+    | "caption"
+    | "overline";
+  color?: "primary" | "secondary" | "tertiary" | "accent";
+  weight?: "normal" | "medium" | "semibold" | "bold";
+  class?: string;
+}
+
+const {
+  as = "p",
+  variant = "body",
+  color = "primary",
+  weight,
+  class: className = "",
+} = Astro.props;
+
+const Element = as;
+
+const baseStyles = "transition-colors";
+
+const variants = {
+  h1: "text-5xl font-bold leading-tight",
+  h2: "text-4xl font-bold leading-tight",
+  h3: "text-3xl font-semibold leading-snug",
+  h4: "text-2xl font-semibold leading-snug",
+  h5: "text-xl font-medium leading-normal",
+  h6: "text-lg font-medium leading-normal",
+  body: "text-base leading-relaxed",
+  "body-sm": "text-sm leading-relaxed",
+  caption: "text-xs leading-normal",
+  overline: "text-xs uppercase tracking-wider font-medium leading-normal",
+};
+
+const colors = {
+  primary: "text-primary",
+  secondary: "text-secondary",
+  tertiary: "text-tertiary",
+  accent: "text-accent-primary",
+};
+
+const weights = {
+  normal: "font-normal",
+  medium: "font-medium",
+  semibold: "font-semibold",
+  bold: "font-bold",
+};
+
+const weightClass = weight ? weights[weight as keyof typeof weights] : "";
+const classes =
+  `${baseStyles} ${variants[variant as keyof typeof variants]} ${colors[color as keyof typeof colors]} ${weightClass} ${className}`.trim();
+---
+
+<Element class={classes}>
+  <slot />
+</Element>

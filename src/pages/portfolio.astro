@@ -1,0 +1,238 @@
+---
+import Layout from "../components/Layout.astro";
+import Button from "../components/Button.astro";
+import Typography from "../components/Typography.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+
+// Sample projects data - you can move this to a separate file or CMS
+const projects = [
+  {
+    title: "Modern E-Commerce Store",
+    description:
+      "A fully responsive online store with custom cart functionality, payment integration, and inventory management.",
+    image: "/projects/ecommerce-store.jpg",
+    category: "E-Commerce",
+    tags: ["React", "Next.js", "Stripe", "Tailwind"],
+    link: "https://example-store.com",
+    caseStudyLink: "/case-studies/ecommerce-store",
+  },
+  {
+    title: "Restaurant Website & Ordering",
+    description:
+      "Beautiful restaurant website with online ordering system, menu management, and reservation booking.",
+    image: "/projects/restaurant.jpg",
+    category: "Web Development",
+    tags: ["Astro", "TypeScript", "API Integration"],
+    link: "https://example-restaurant.com",
+    caseStudyLink: "/case-studies/restaurant",
+  },
+  {
+    title: "SaaS Product Dashboard",
+    description:
+      "Clean, intuitive dashboard for a B2B SaaS product with real-time analytics and data visualization.",
+    image: "/projects/saas-dashboard.jpg",
+    category: "UI/UX Design",
+    tags: ["React", "D3.js", "PostgreSQL", "Design System"],
+    link: "https://example-saas.com",
+    caseStudyLink: "/case-studies/saas-dashboard",
+  },
+  {
+    title: "Real Estate Platform",
+    description:
+      "Property listing platform with advanced search, filters, virtual tours, and agent management.",
+    image: "/projects/real-estate.jpg",
+    category: "Web Development",
+    tags: ["Vue.js", "Node.js", "MongoDB", "Maps API"],
+    link: "https://example-realestate.com",
+  },
+  {
+    title: "Fitness Studio Website",
+    description:
+      "Engaging website for a local fitness studio with class schedules, trainer profiles, and membership sign-ups.",
+    image: "/projects/fitness.jpg",
+    category: "Web Development",
+    tags: ["WordPress", "Custom Theme", "Booking System"],
+    link: "https://example-fitness.com",
+    caseStudyLink: "/case-studies/fitness-studio",
+  },
+  {
+    title: "Mobile App Landing Page",
+    description:
+      "High-converting landing page for a mobile app launch with animations and app store integration.",
+    image: "/projects/app-landing.jpg",
+    category: "UI/UX Design",
+    tags: ["HTML", "CSS", "JavaScript", "Animations"],
+    link: "https://example-app.com",
+  },
+];
+---
+
+<Layout title="Portfolio | My Agency">
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-4 py-16 text-center">
+    <Typography as="h1" variant="h1" class="mb-6">Our Work</Typography>
+    <Typography
+      as="p"
+      variant="body"
+      color="secondary"
+      class="max-w-3xl mx-auto"
+    >
+      Explore our recent projects and see how we've helped businesses transform
+      their digital presence. Each project represents our commitment to quality,
+      innovation, and results.
+    </Typography>
+  </section>
+
+  <!-- Filter Section (Optional) -->
+  <section class="max-w-6xl mx-auto px-4 py-6">
+    <div class="flex gap-3 justify-center flex-wrap">
+      <Button variant="primary" size="sm">All Projects</Button>
+      <Button variant="ghost" size="sm">Web Development</Button>
+      <Button variant="ghost" size="sm">E-Commerce</Button>
+      <Button variant="ghost" size="sm">UI/UX Design</Button>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {
+        projects.map((project) => (
+          <ProjectCard
+            title={project.title}
+            description={project.description}
+            image={project.image}
+            category={project.category}
+            tags={project.tags}
+            link={project.link}
+            caseStudyLink={project.caseStudyLink}
+          />
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="bg-background-secondary py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div>
+          <Typography as="div" variant="h1" color="accent" class="mb-2"
+            >50+</Typography
+          >
+          <Typography as="p" color="secondary">Projects Delivered</Typography>
+        </div>
+        <div>
+          <Typography as="div" variant="h1" color="accent" class="mb-2"
+            >15+</Typography
+          >
+          <Typography as="p" color="secondary">Industries Served</Typography>
+        </div>
+        <div>
+          <Typography as="div" variant="h1" color="accent" class="mb-2"
+            >98%</Typography
+          >
+          <Typography as="p" color="secondary">Client Satisfaction</Typography>
+        </div>
+        <div>
+          <Typography as="div" variant="h1" color="accent" class="mb-2"
+            >2M+</Typography
+          >
+          <Typography as="p" color="secondary">Users Reached</Typography>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="max-w-4xl mx-auto px-4 py-12">
+    <div
+      class="bg-background-secondary rounded-lg p-8 border border-border-primary text-center"
+    >
+      <Typography as="p" variant="body" color="secondary" class="mb-4 italic">
+        "The team delivered an exceptional website that exceeded our
+        expectations. Our online sales have increased by 150% since the launch.
+        Highly recommended!"
+      </Typography>
+      <Typography as="p" weight="medium"> Michael Thompson </Typography>
+      <Typography as="p" variant="body-sm" color="secondary">
+        CEO, Thompson Retail Group
+      </Typography>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-12">
+      <Typography as="h2" variant="h2" class="mb-4">How We Work</Typography>
+      <Typography as="p" color="secondary" class="max-w-2xl mx-auto">
+        Our proven process ensures successful project delivery every time
+      </Typography>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-6">
+      <div class="text-center">
+        <div
+          class="w-12 h-12 rounded-full bg-accent-primary text-white flex items-center justify-center text-xl font-bold mx-auto mb-3"
+        >
+          1
+        </div>
+        <Typography as="h3" variant="h5" class="mb-2">Discovery</Typography>
+        <Typography as="p" variant="body-sm" color="secondary">
+          Understanding your goals and requirements
+        </Typography>
+      </div>
+
+      <div class="text-center">
+        <div
+          class="w-12 h-12 rounded-full bg-accent-primary text-white flex items-center justify-center text-xl font-bold mx-auto mb-3"
+        >
+          2
+        </div>
+        <Typography as="h3" variant="h5" class="mb-2">Design</Typography>
+        <Typography as="p" variant="body-sm" color="secondary">
+          Creating beautiful, user-friendly designs
+        </Typography>
+      </div>
+
+      <div class="text-center">
+        <div
+          class="w-12 h-12 rounded-full bg-accent-primary text-white flex items-center justify-center text-xl font-bold mx-auto mb-3"
+        >
+          3
+        </div>
+        <Typography as="h3" variant="h5" class="mb-2">Development</Typography>
+        <Typography as="p" variant="body-sm" color="secondary">
+          Building with clean, scalable code
+        </Typography>
+      </div>
+
+      <div class="text-center">
+        <div
+          class="w-12 h-12 rounded-full bg-accent-primary text-white flex items-center justify-center text-xl font-bold mx-auto mb-3"
+        >
+          4
+        </div>
+        <Typography as="h3" variant="h5" class="mb-2">Launch</Typography>
+        <Typography as="p" variant="body-sm" color="secondary">
+          Deploying and supporting your success
+        </Typography>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="max-w-6xl mx-auto px-4 py-16 text-center">
+    <Typography as="h2" variant="h2" class="mb-4"
+      >Ready to Start Your Project?</Typography
+    >
+    <Typography as="p" color="secondary" class="mb-8 max-w-2xl mx-auto">
+      Let's create something amazing together. Get in touch to discuss your
+      project.
+    </Typography>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <Button variant="primary" size="lg">Start a Project</Button>
+      <Button variant="outline" size="lg">Schedule a Call</Button>
+    </div>
+  </section>
+</Layout>

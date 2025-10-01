@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@media (prefers-color-scheme: light) {
+  :root {
+    /* Light mode colors */
+    --color-bg-primary: #ffffff;
+    --color-bg-secondary: #f8f8f8;
+    --color-bg-tertiary: #e0f2ef;
+
+    --color-text-primary: #1d2b3e;
+    --color-text-secondary: #1d3557;
+    --color-text-tertiary: #457b9d;
+
+    --color-border-primary: #f8f8f8;
+    --color-border-secondary: #e63946;
+
+    --color-accent-primary: #e63946;
+    --color-accent-secondary: #ec9a9a;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark mode colors */
+    --color-bg-primary: #1d2b3e;
+    --color-bg-secondary: #1d3557;
+    --color-bg-tertiary: #457b9d;
+
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #f8f8f8;
+    --color-text-tertiary: #e0f2ef;
+
+    --color-border-primary: #1d3557;
+    --color-border-secondary: #e63946;
+
+    --color-accent-primary: #e63946;
+    --color-accent-secondary: #ec9a9a;
+  }
+}
+
+@theme {
+  --color-background-primary: var(--color-bg-primary);
+  --color-background-secondary: var(--color-bg-secondary);
+  --color-background-tertiary: var(--color-bg-tertiary);
+
+  --color-primary: var(--color-text-primary);
+  --color-secondary: var(--color-text-secondary);
+  --color-tertiary: var(--color-text-tertiary);
+
+  --color-border-primary: var(--color-border-primary);
+  --color-border-secondary: var(--color-border-secondary);
+
+  --color-accent-primary: var(--color-accent-primary);
+  --color-accent-secondary: var(--color-accent-secondary);
+}
+
+body {
+  background-color: var(--color-background-primary);
+  color: var(--color-primary);
+}
+
+/* Default light logo */
+.logo {
+  content: url("/images/logo-light.png");
+}
+
+/* Dark mode logo */
+@media (prefers-color-scheme: dark) {
+  .logo {
+    content: url("/images/logo-dark.png");
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.3s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.3s ease-out;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
